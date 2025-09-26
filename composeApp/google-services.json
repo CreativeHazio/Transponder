@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "704258273851",
+    "project_id": "transpoder-chat-app",
+    "storage_bucket": "transpoder-chat-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:704258273851:android:daa5af635a02314917e21e",
+        "android_client_info": {
+          "package_name": "com.upwork.transponder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCju1hVRMt_GS5v5bw8EXwMzTIsrx6vZs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
